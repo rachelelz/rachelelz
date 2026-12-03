@@ -13,6 +13,4 @@ The three marketing tools each run on sample data in a couple of minutes, withou
 
 ## Why I build these
 
-I have two small kids, and I've stopped treating every hour a tool saves as room for more work. Some of that time should go back to the rest of life. I write about that on [LinkedIn](https://www.linkedin.com/in/rachelguglietti/): how AI changes the way we work, and what happens to the time it saves.
-
-From January 2027 I'm available for freelance and consulting work on marketing operations and the weekly jobs above.
+I write on [LinkedIn](https://www.linkedin.com/in/rachelguglietti/) about how AI changes the way we work, and what happens to the time it saves.
